@@ -1,0 +1,2373 @@
+ 
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>CyberSec Academy - أكاديمية الأمن السيبراني</title>
+    <meta name="description" content="تعلم الأمن السيبراني وأدواته مع تجارب عملية ومحتوى عربي احترافي.">
+    <meta property="og:title" content="CyberSec Academy">
+    <meta property="og:description" content="تعلم الأمن السيبراني، أدوات، تجارب عملية، موارد عربية.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/icons/cyber-icon.ico">
+    <meta property="og:locale" content="ar_AR">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/icons/cyber-icon.ico">
+    
+</head>
+
+<body>
+    <a href="#home" class="visually-hidden" style="position:absolute;top:-1000px;left:-1000px;">تخطي إلى المحتوى</a>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <button class="hamburger" aria-label="القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>CyberSec Academy</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">الرئيسية</a></li>
+                <li><a href="#tools" class="nav-link" data-section="tools">الأدوات</a></li>
+                <li><a href="#tutorials" class="nav-link" data-section="tutorials">الدروس</a></li>
+                <li class="nav-dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">المزيد <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#about" class="nav-link" data-section="about">من نحن</a></li>
+                        <li><a href="#contact" class="nav-link" data-section="contact">اتصل بنا</a></li>
+                    </ul>
+                </li>
+            </ul>
+                        <i class="fas fa-ellipsis-v"></i>
+                        <span>المزيد</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#tools" class="nav-link" data-section="tools">
+                            <i class="fas fa-toolbox"></i>
+                            <span>أدوات مختصرة</span>
+                        </a>
+                        <a href="#certifications" class="nav-link" data-section="certifications">
+                            <i class="fas fa-certificate"></i>
+                            <span>الشهادات</span>
+                        </a>
+                        <a href="#blog" class="nav-link" data-section="blog">
+                            <i class="fas fa-blog"></i>
+                            <span>المدونة</span>
+                        </a>
+                        <a href="#achievements" class="nav-link" data-section="achievements">
+                            <i class="fas fa-trophy"></i>
+                            <span>الإنجازات</span>
+                        </a>
+                        <a href="#partners" class="nav-link" data-section="partners">
+                            <i class="fas fa-handshake"></i>
+                            <span>شركاؤنا</span>
+                        </a>
+                        <a href="#challenges" class="nav-link" data-section="challenges">
+                            <i class="fas fa-gamepad"></i>
+                            <span>التحديات</span>
+                        </a>
+                        <a href="#problems" class="nav-link" data-section="problems">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span>المشاكل الشائعة</span>
+                        </a>
+                        <a href="#terminal" class="nav-link" data-section="terminal">
+                            <i class="fas fa-terminal"></i>
+                            <span>التيرمنال العملي</span>
+                        </a>
+                        <a href="#courses" class="nav-link" data-section="courses">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>الدورات المدفوعة</span>
+                        </a>
+                        <a href="#development" class="nav-link" data-section="development">
+                            <i class="fas fa-code-branch"></i>
+                            <span>التطويرات</span>
+                        </a>
+                        <a href="#customer-service" class="nav-link" data-section="customer-service">
+                            <i class="fas fa-headset"></i>
+                            <span>خدمة العملاء</span>
+                        </a>
+                        <a href="#settings" class="nav-link" data-section="settings">
+                            <i class="fas fa-cog"></i>
+                            <span>الإعدادات</span>
+                        </a>
+                        <a href="#developer" class="nav-link" data-section="developer">
+                            <i class="fas fa-user-tie"></i>
+                            <span>المطور</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="nav-controls">
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- الصفحة الرئيسية -->
+    <section id="home" class="section active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="glow-text">أكاديمية الأمن السيبراني</span>
+                </h1>
+                <p class="hero-subtitle">تعلم الأمن السيبراني بطريقة تفاعلية وممتعة</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <i class="fas fa-tools"></i>
+                        <span class="stat-number" data-target="15">0</span>
+                        <span class="stat-label">أداة</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-code"></i>
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-label">تجربة عملية</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-users"></i>
+                        <span class="stat-number" data-target="1000">0</span>
+                        <span class="stat-label">متدرب</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('tools')">
+                        <i class="fas fa-rocket"></i>
+                        ابدأ التعلم
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('practical')">
+                        <i class="fas fa-play"></i>
+                        التجارب العملية
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="cyber-grid">
+                    <div class="grid-item"></div>
+                    <div class="grid-item"></div>
+                    <div class="grid-item"></div>
+                    <div class="grid-item"></div>
+                    <div class="grid-item"></div>
+                    <div class="grid-item"></div>
+                    <div class="grid-item"></div>
+                    <div class="grid-item"></div>
+                    <div class="grid-item"></div>
+                </div>
+                <div class="floating-icons">
+                    <i class="fas fa-shield-alt"></i>
+                    <i class="fas fa-lock"></i>
+                    <i class="fas fa-key"></i>
+                    <i class="fas fa-bug"></i>
+                    <i class="fas fa-network-wired"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- قسم الأدوات -->
+    <section id="tools" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">أدوات الأمن السيبراني</h2>
+                <p class="section-subtitle">تعلم واستخدم أفضل الأدوات في مجال الأمن السيبراني</p>
+            </div>
+            <div class="tools-grid">
+                <!-- أداة nMap -->
+                <div class="tool-card" data-tool="nmap">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=300&fit=crop&crop=center" alt="nMap Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-search"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">nMap</h3>
+                    <p class="tool-description">أداة مسح الشبكات واكتشاف الخدمات</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">مسح الشبكات</span>
+                        <span class="feature-tag">اكتشاف الخدمات</span>
+                        <span class="feature-tag">تحليل المنافذ</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('nmap')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Wireshark -->
+                <div class="tool-card" data-tool="wireshark">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center" alt="Wireshark Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Wireshark</h3>
+                    <p class="tool-description">تحليل حركة الشبكة وفحص الحزم</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">تحليل الشبكة</span>
+                        <span class="feature-tag">فحص الحزم</span>
+                        <span class="feature-tag">مراقبة الحركة</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('wireshark')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Metasploit -->
+                <div class="tool-card" data-tool="metasploit">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop&crop=center" alt="Metasploit Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-bomb"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Metasploit</h3>
+                    <p class="tool-description">إطار عمل لاختبار الاختراق</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">اختبار الاختراق</span>
+                        <span class="feature-tag">استغلال الثغرات</span>
+                        <span class="feature-tag">تطوير الثغرات</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('metasploit')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Burp Suite -->
+                <div class="tool-card" data-tool="burp">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&h=300&fit=crop&crop=center" alt="Burp Suite Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-spider"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Burp Suite</h3>
+                    <p class="tool-description">اختبار أمان تطبيقات الويب</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">اختبار الويب</span>
+                        <span class="feature-tag">تحليل الطلبات</span>
+                        <span class="feature-tag">كشف الثغرات</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('burp')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة John the Ripper -->
+                <div class="tool-card" data-tool="john">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=400&h=300&fit=crop&crop=center" alt="John the Ripper Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-key"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">John the Ripper</h3>
+                    <p class="tool-description">كسر كلمات المرور</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">كسر كلمات المرور</span>
+                        <span class="feature-tag">هجمات القاموس</span>
+                        <span class="feature-tag">هجمات القوة الغاشمة</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('john')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Aircrack-ng -->
+                <div class="tool-card" data-tool="aircrack">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center" alt="Aircrack-ng Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-wifi"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Aircrack-ng</h3>
+                    <p class="tool-description">اختبار أمان الشبكات اللاسلكية</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">الشبكات اللاسلكية</span>
+                        <span class="feature-tag">كسر WEP/WPA</span>
+                        <span class="feature-tag">تحليل WiFi</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('aircrack')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة OWASP ZAP -->
+                <div class="tool-card" data-tool="zap">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=300&fit=crop&crop=center" alt="OWASP ZAP Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-shield-virus"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">OWASP ZAP</h3>
+                    <p class="tool-description">أداة مفتوحة المصدر لاختبار أمان الويب</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">مفتوح المصدر</span>
+                        <span class="feature-tag">اختبار الويب</span>
+                        <span class="feature-tag">كشف الثغرات</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('zap')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة SQLMap -->
+                <div class="tool-card" data-tool="sqlmap">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=400&h=300&fit=crop&crop=center" alt="SQLMap Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">SQLMap</h3>
+                    <p class="tool-description">كشف واستغلال ثغرات SQL Injection</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">SQL Injection</span>
+                        <span class="feature-tag">قواعد البيانات</span>
+                        <span class="feature-tag">استغلال الثغرات</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('sqlmap')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Hydra -->
+                <div class="tool-card" data-tool="hydra">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center" alt="Hydra Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Hydra</h3>
+                    <p class="tool-description">هجمات القوة الغاشمة على الخدمات</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">القوة الغاشمة</span>
+                        <span class="feature-tag">كسر كلمات المرور</span>
+                        <span class="feature-tag">هجمات متعددة</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('hydra')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Nikto -->
+                <div class="tool-card" data-tool="nikto">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop&crop=center" alt="Nikto Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-search-plus"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Nikto</h3>
+                    <p class="tool-description">مسح خوادم الويب للثغرات</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">مسح الويب</span>
+                        <span class="feature-tag">كشف الثغرات</span>
+                        <span class="feature-tag">فحص الخوادم</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('nikto')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Nessus -->
+                <div class="tool-card" data-tool="nessus">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=400&h=300&fit=crop&crop=center" alt="Nessus Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Nessus</h3>
+                    <p class="tool-description">مسح الثغرات الأمنية</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">مسح الثغرات</span>
+                        <span class="feature-tag">تقييم المخاطر</span>
+                        <span class="feature-tag">تقارير مفصلة</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('nessus')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Maltego -->
+                <div class="tool-card" data-tool="maltego">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=400&h=300&fit=crop&crop=center" alt="Maltego Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-sitemap"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Maltego</h3>
+                    <p class="tool-description">جمع المعلومات والاستخبارات</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">جمع المعلومات</span>
+                        <span class="feature-tag">الاستخبارات</span>
+                        <span class="feature-tag">التحليل البصري</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('maltego')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Cobalt Strike -->
+                <div class="tool-card" data-tool="cobalt">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center" alt="Cobalt Strike Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-crosshairs"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Cobalt Strike</h3>
+                    <p class="tool-description">محاكاة التهديدات المتقدمة</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">محاكاة التهديدات</span>
+                        <span class="feature-tag">الاختراق المتقدم</span>
+                        <span class="feature-tag">التحكم عن بعد</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('cobalt')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Ghidra -->
+                <div class="tool-card" data-tool="ghidra">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=300&fit=crop&crop=center" alt="Ghidra Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Ghidra</h3>
+                    <p class="tool-description">عكس هندسة البرمجيات</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">عكس الهندسة</span>
+                        <span class="feature-tag">تحليل البرمجيات</span>
+                        <span class="feature-tag">مفتوح المصدر</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('ghidra')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+
+                <!-- أداة Volatility -->
+                <div class="tool-card" data-tool="volatility">
+                    <div class="tool-image-container">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop&crop=center" alt="Volatility Tool" class="tool-image">
+                        <div class="image-overlay">
+                            <div class="tool-icon">
+                                <i class="fas fa-memory"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="tool-name">Volatility</h3>
+                    <p class="tool-description">تحليل ذاكرة النظام</p>
+                    <div class="tool-features">
+                        <span class="feature-tag">تحليل الذاكرة</span>
+                        <span class="feature-tag">التحقيق الجنائي</span>
+                        <span class="feature-tag">كشف البرمجيات الخبيثة</span>
+                    </div>
+                    <button class="tool-btn" onclick="openToolModal('volatility')">
+                        <i class="fas fa-play"></i>
+                        تعلم الآن
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأدوات الشامل (50 أداة) -->
+    <section id="tools-comprehensive" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">أدوات الأمن السيبراني الشاملة</h2>
+                <p class="section-subtitle">مكتبة كاملة تحتوي على 50 أداة أمنية حقيقية مع شرح مفصل لكل أداة</p>
+            </div>
+
+            <!-- مقدمة عن Kali Linux -->
+            <div class="kali-intro-card" style="background: var(--card-bg); border: 1px solid var(--border-color); border-radius: var(--border-radius-lg); padding: var(--spacing-xl); margin-bottom: var(--spacing-xl); text-align: center;">
+                <h3 style="color: var(--primary-color); margin-bottom: var(--spacing-md); font-size: 2rem;">
+                    <i class="fab fa-linux"></i> مقدمة عن Kali Linux
+                </h3>
+                <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: var(--spacing-lg); font-size: 1.1rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+                    Kali Linux هو توزيعة لينكس متخصصة في اختبار الاختراق والأمن السيبراني. يحتوي على أكثر من 600 أداة أمنية مدمجة جاهزة للاستخدام. تم تطويره من قبل Offensive Security وهو مجاني تماماً ومفتوح المصدر. جميع الأدوات الموجودة في هذا القسم متوفرة داخل Kali Linux ويمكن تثبيتها بسهولة.
+                </p>
+                <div style="display: flex; gap: var(--spacing-md); justify-content: center; flex-wrap: wrap; margin-top: var(--spacing-lg);">
+                    <a href="https://www.kali.org/get-kali/#kali-installer-images" target="_blank" class="btn btn-primary" style="text-decoration: none;">
+                        <i class="fas fa-download"></i> تحميل Kali Linux
+                    </a>
+                    <a href="https://github.com/offensive-security/kali-linux" target="_blank" class="btn btn-secondary" style="text-decoration: none;">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="tools-filter" style="margin-bottom: var(--spacing-xl); display: flex; gap: var(--spacing-md); flex-wrap: wrap; align-items: center; justify-content: center;">
+                <input type="text" id="toolsSearch" placeholder="ابحث عن أداة..." style="flex: 1; min-width: 250px; max-width: 400px; padding: var(--spacing-md); background: var(--darker-bg); border: 1px solid var(--border-color); border-radius: var(--border-radius); color: var(--text-primary); font-size: 1rem;">
+                <select id="toolsCategory" style="padding: var(--spacing-md); background: var(--darker-bg); border: 1px solid var(--border-color); border-radius: var(--border-radius); color: var(--text-primary); font-size: 1rem; cursor: pointer;">
+                    <option value="all">جميع الفئات</option>
+                    <option value="network">مسح الشبكات</option>
+                    <option value="web">أمان الويب</option>
+                    <option value="password">كسر كلمات المرور</option>
+                    <option value="exploitation">استغلال الثغرات</option>
+                    <option value="forensics">التحقيق الجنائي</option>
+                    <option value="wireless">الشبكات اللاسلكية</option>
+                    <option value="analysis">تحليل البرمجيات</option>
+                </select>
+            </div>
+
+            <div class="tools-grid-comprehensive" id="toolsComprehensiveGrid">
+                <!-- سيتم إضافة 50 أداة هنا عبر JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التجارب العملية -->
+    <section id="practical" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">التجارب العملية</h2>
+                <p class="section-subtitle">اختبر مهاراتك في بيئة آمنة ومحاكاة</p>
+            </div>
+            <div class="practical-grid">
+                <div class="practical-card">
+                    <div class="practical-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3>مختبر الثغرات</h3>
+                    <p>تدرب على اكتشاف واستغلال الثغرات الأمنية</p>
+                    <button class="practical-btn" onclick="startVulnerabilityLab()">
+                        <i class="fas fa-play"></i>
+                        ابدأ التجربة
+                    </button>
+                </div>
+                <div class="practical-card">
+                    <div class="practical-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>تحليل الشبكة</h3>
+                    <p>تعلم كيفية تحليل حركة الشبكة واكتشاف التهديدات</p>
+                    <button class="practical-btn" onclick="startNetworkLab()">
+                        <i class="fas fa-play"></i>
+                        ابدأ التجربة
+                    </button>
+                </div>
+                <div class="practical-card">
+                    <div class="practical-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>اختبار الاختراق</h3>
+                    <p>اختبر دفاعات النظام واكتشف نقاط الضعف</p>
+                    <button class="practical-btn" onclick="startPentestLab()">
+                        <i class="fas fa-play"></i>
+                        ابدأ التجربة
+                    </button>
+                </div>
+                <div class="practical-card">
+                    <div class="practical-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>أمان قواعد البيانات</h3>
+                    <p>تعلم حماية قواعد البيانات من الهجمات</p>
+                    <button class="practical-btn" onclick="startDatabaseLab()">
+                        <i class="fas fa-play"></i>
+                        ابدأ التجربة
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم Kali Linux -->
+    <section id="kali" class="section kali-hacker-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title hacker-text">Kali Linux</h2>
+                <p class="section-subtitle">دخول إلى عالم الهاكر - تعلم Kali Linux</p>
+            </div>
+            
+            <!-- Hacker Terminal Interface -->
+            <div class="kali-terminal-wrapper">
+                <div class="kali-terminal-container">
+                    <div class="terminal-header-hacker">
+                        <div class="terminal-buttons-hacker">
+                            <span class="term-btn term-btn-close"></span>
+                            <span class="term-btn term-btn-minimize"></span>
+                            <span class="term-btn term-btn-maximize"></span>
+                        </div>
+                        <div class="terminal-title-hacker">
+                            <i class="fab fa-linux"></i> root@kali:~# 
+                            <span class="typing-cursor">|</span>
+                        </div>
+                    </div>
+                    <div class="terminal-body-hacker" id="kaliTerminal">
+                        <div class="terminal-line-hacker">
+                            <span class="terminal-prompt">root@kali:~#</span>
+                            <span class="terminal-text typing-animation" data-text="echo 'Initializing Kali Linux Environment...'">Initializing Kali Linux Environment...</span>
+                        </div>
+                        <div class="terminal-line-hacker">
+                            <span class="terminal-prompt">root@kali:~#</span>
+                            <span class="terminal-text typing-animation" data-text="whoami">root</span>
+                        </div>
+                        <div class="terminal-line-hacker">
+                            <span class="terminal-prompt">root@kali:~#</span>
+                            <span class="terminal-text typing-animation" data-text="cat /etc/os-release | grep NAME">NAME="Kali GNU/Linux"</span>
+                        </div>
+                        <div class="terminal-line-hacker">
+                            <span class="terminal-prompt">root@kali:~#</span>
+                            <span class="terminal-text typing-animation" data-text="dpkg -l | wc -l">600+ tools installed</span>
+                        </div>
+                        <div class="terminal-line-hacker">
+                            <span class="terminal-prompt">root@kali:~#</span>
+                            <span class="terminal-text typing-animation" data-text="systemctl status ssh">SSH service: ACTIVE</span>
+                        </div>
+                        <div class="terminal-line-hacker">
+                            <span class="terminal-prompt">root@kali:~#</span>
+                            <span class="terminal-text typing-animation" data-text="msfconsole --version">Metasploit Framework 6.x loaded</span>
+                        </div>
+                        <div class="terminal-line-hacker">
+                            <span class="terminal-prompt">root@kali:~#</span>
+                            <span class="terminal-text typing-animation" data-text="nmap --version">Nmap 7.x ready</span>
+                        </div>
+                        <div class="terminal-line-hacker">
+                            <span class="terminal-prompt">root@kali:~#</span>
+                            <span class="terminal-text terminal-glitch" data-text="[+] System Ready - Welcome to Kali Linux">[+] System Ready - Welcome to Kali Linux</span>
+                        </div>
+                        <div class="terminal-line-hacker active-line">
+                            <span class="terminal-prompt">root@kali:~#</span>
+                            <span class="terminal-cursor-blink">_</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kali Linux Info & Video -->
+            <div class="kali-content-hacker">
+                <div class="kali-info-section">
+                    <div class="kali-image-gallery">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=450&fit=crop" alt="Kali Linux" class="kali-image floating-image" />
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=300&fit=crop" alt="Kali Tools" class="kali-image floating-image" style="animation-delay: 0.5s;" />
+                    </div>
+                    
+                    <div class="kali-description-hacker">
+                        <h3 class="hacker-text">ما هو Kali Linux؟</h3>
+                        <p>Kali Linux هو توزيعة لينكس متخصصة في اختبار الاختراق والأمن السيبراني. تم تطويره من قبل Offensive Security ويحتوي على أكثر من 600 أداة أمنية مدمجة جاهزة للاستخدام.</p>
+                        
+                        <div class="kali-features-grid">
+                            <div class="kali-feature-card">
+                                <i class="fas fa-tools"></i>
+                                <span>600+ أداة أمنية</span>
+                            </div>
+                            <div class="kali-feature-card">
+                                <i class="fas fa-dollar-sign"></i>
+                                <span>مجاني بالكامل</span>
+                            </div>
+                            <div class="kali-feature-card">
+                                <i class="fas fa-code-branch"></i>
+                                <span>مفتوح المصدر</span>
+                            </div>
+                            <div class="kali-feature-card">
+                                <i class="fas fa-sync-alt"></i>
+                                <span>تحديثات دورية</span>
+                            </div>
+                        </div>
+
+                        <!-- Download Links -->
+                        <div class="kali-download-links">
+                            <a href="https://www.kali.org/get-kali/#kali-installer-images" target="_blank" class="kali-download-btn">
+                                <i class="fas fa-download"></i>
+                                <div>
+                                    <strong>تحميل Kali Linux</strong>
+                                    <small>أحدث إصدار مجاني</small>
+                                </div>
+                            </a>
+                            <a href="https://github.com/offensive-security/kali-linux" target="_blank" class="kali-download-btn">
+                                <i class="fab fa-github"></i>
+                                <div>
+                                    <strong>GitHub</strong>
+                                    <small>المصدر الكود</small>
+                                </div>
+                            </a>
+                            <a href="https://code.visualstudio.com/" target="_blank" class="kali-download-btn">
+                                <i class="fas fa-code"></i>
+                                <div>
+                                    <strong>Visual Studio Code</strong>
+                                    <small>محرر الكود</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Section -->
+                <div class="kali-video-section">
+                    <h3 class="hacker-text">فيديو تعليمي: كيفية تثبيت Kali Linux</h3>
+                    <div class="video-wrapper-hacker">
+                        <div class="video-container-hacker">
+                            <iframe 
+                                src="https://www.youtube.com/embed/JOC4ld26wkI" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                                class="kali-video-iframe">
+                            </iframe>
+                        </div>
+                        <div class="video-info-hacker">
+                            <h4>دليل شامل: تثبيت Kali Linux 2024</h4>
+                            <p>تعلم كيفية تحميل وتثبيت Kali Linux على VirtualBox خطوة بخطوة مع شرح مفصل لكل مرحلة</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-clock"></i> مدة الفيديو: متوفر</span>
+                                <span><i class="fas fa-eye"></i> شاهد على YouTube</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الشهادات والاعتمادات -->
+    <section id="certifications" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">الشهادات والاعتمادات</h2>
+                <p class="section-subtitle">احصل على شهادات معتمدة في الأمن السيبراني</p>
+            </div>
+            <div class="certifications-grid">
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>CEH - Certified Ethical Hacker</h3>
+                    <p>شهادة معتمدة في الاختراق الأخلاقي</p>
+                    <div class="cert-details">
+                        <span><i class="fas fa-clock"></i> 40 ساعة</span>
+                        <span><i class="fas fa-star"></i> 4.8/5</span>
+                    </div>
+                    <button class="cert-btn" onclick="openCertificationCourse('ceh')">
+                        <i class="fas fa-graduation-cap"></i>
+                        ابدأ الآن
+                    </button>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>CISSP - Security Professional</h3>
+                    <p>شهادة محترف أمن المعلومات</p>
+                    <div class="cert-details">
+                        <span><i class="fas fa-clock"></i> 60 ساعة</span>
+                        <span><i class="fas fa-star"></i> 4.9/5</span>
+                    </div>
+                    <button class="cert-btn" onclick="openCertificationCourse('cissp')">
+                        <i class="fas fa-graduation-cap"></i>
+                        ابدأ الآن
+                    </button>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>CompTIA Security+</h3>
+                    <p>شهادة أساسية في الأمن السيبراني</p>
+                    <div class="cert-details">
+                        <span><i class="fas fa-clock"></i> 30 ساعة</span>
+                        <span><i class="fas fa-star"></i> 4.7/5</span>
+                    </div>
+                    <button class="cert-btn" onclick="openCertificationCourse('securityplus')">
+                        <i class="fas fa-graduation-cap"></i>
+                        ابدأ الآن
+                    </button>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3>OSCP - Penetration Testing</h3>
+                    <p>شهادة اختبار الاختراق العملي</p>
+                    <div class="cert-details">
+                        <span><i class="fas fa-clock"></i> 80 ساعة</span>
+                        <span><i class="fas fa-star"></i> 5.0/5</span>
+                    </div>
+                    <button class="cert-btn" onclick="openCertificationCourse('oscp')">
+                        <i class="fas fa-graduation-cap"></i>
+                        ابدأ الآن
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المدونة والمقالات -->
+    <section id="blog" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">المدونة والمقالات</h2>
+                <p class="section-subtitle">مقالات وتحديثات في الأمن السيبراني</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=400&h=250&fit=crop" alt="Blog Post">
+                        <div class="blog-date">
+                            <i class="fas fa-calendar"></i>
+                            <span>15 يناير 2024</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-category">أساسيات الأمن</div>
+                        <h3>دليل شامل لأساسيات الأمن السيبراني</h3>
+                        <p>تعرف على المبادئ الأساسية للأمن السيبراني وكيفية حماية نفسك من التهديدات الإلكترونية</p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <i class="fas fa-user"></i>
+                                <span>محمد المساعيد</span>
+                            </div>
+                            <a href="#" class="blog-read-more" onclick="openBlogArticle('basics')">
+                                اقرأ المزيد <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=250&fit=crop" alt="Blog Post">
+                        <div class="blog-date">
+                            <i class="fas fa-calendar"></i>
+                            <span>12 يناير 2024</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-category">اختبار الاختراق</div>
+                        <h3>كيف تبدأ في اختبار الاختراق</h3>
+                        <p>دليل شامل للمبتدئين في مجال اختبار الاختراق والأدوات الأساسية التي تحتاجها</p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <i class="fas fa-user"></i>
+                                <span>محمد المساعيد</span>
+                            </div>
+                            <a href="#" class="blog-read-more" onclick="openBlogArticle('pentesting')">
+                                اقرأ المزيد <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=250&fit=crop" alt="Blog Post">
+                        <div class="blog-date">
+                            <i class="fas fa-calendar"></i>
+                            <span>10 يناير 2024</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-category">أدوات الأمن</div>
+                        <h3>أفضل 10 أدوات أمنية لعام 2024</h3>
+                        <p>تعرف على أحدث وأقوى الأدوات الأمنية التي يجب أن تكون في صندوق أدواتك</p>
+                        <div class="blog-footer">
+                            <div class="blog-author">
+                                <i class="fas fa-user"></i>
+                                <span>محمد المساعيد</span>
+                            </div>
+                            <a href="#" class="blog-read-more" onclick="openBlogArticle('tools')">
+                                اقرأ المزيد <i class="fas fa-arrow-left"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإحصائيات والإنجازات -->
+    <section id="achievements" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">إحصائيات وإنجازات</h2>
+                <p class="section-subtitle">أرقام تتحدث عن نفسها</p>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="achievement-number" data-target="5000">0</div>
+                    <div class="achievement-label">متدرب نشط</div>
+                    <div class="achievement-trend">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+25% هذا الشهر</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="achievement-number" data-target="1200">0</div>
+                    <div class="achievement-label">شهادة صادرة</div>
+                    <div class="achievement-trend">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+15% هذا الشهر</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="achievement-number" data-target="150">0</div>
+                    <div class="achievement-label">فيديو تعليمي</div>
+                    <div class="achievement-trend">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>+10 هذا الشهر</span>
+                    </div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="achievement-number" data-target="4.9">0</div>
+                    <div class="achievement-label">تقييم المتدربين</div>
+                    <div class="achievement-trend">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>من 500+ تقييم</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الشراكات -->
+    <section id="partners" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">شركاؤنا</h2>
+                <p class="section-subtitle">نعمل مع أفضل المؤسسات التعليمية والتقنية</p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <div class="partner-logo">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <h4>Google Security</h4>
+                    <p>شريك في الأمن السيبراني</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <h4>Microsoft Azure</h4>
+                    <p>شريك في الحوسبة السحابية</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <h4>AWS Security</h4>
+                    <p>شريك في الأمن السحابي</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Kali Linux</h4>
+                    <p>شريك في الأدوات الأمنية</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h4>جامعات محلية</h4>
+                    <p>شراكات تعليمية</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h4>شركات تقنية</h4>
+                    <p>شراكات استراتيجية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التحديات والمسابقات -->
+    <section id="challenges" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">التحديات والمسابقات</h2>
+                <p class="section-subtitle">اختبر مهاراتك في تحديات واقعية</p>
+            </div>
+            <div class="challenges-grid">
+                <div class="challenge-card easy">
+                    <div class="challenge-badge easy-badge">
+                        <i class="fas fa-leaf"></i> سهل
+                    </div>
+                    <h3>تحدي SQL Injection</h3>
+                    <p>اكتشف ثغرة SQL Injection في موقع محمي</p>
+                    <div class="challenge-info">
+                        <span><i class="fas fa-users"></i> 1564 متدرب</span>
+                        <span><i class="fas fa-check-circle"></i> 98% حلّوه</span>
+                    </div>
+                    <button class="challenge-btn" onclick="startChallenge('sql')">
+                        <i class="fas fa-play"></i> ابدأ التحدي
+                    </button>
+                </div>
+                <div class="challenge-card medium">
+                    <div class="challenge-badge medium-badge">
+                        <i class="fas fa-fire"></i> متوسط
+                    </div>
+                    <h3>تحدي XSS</h3>
+                    <p>استغل ثغرة XSS لتنفيذ كود JavaScript</p>
+                    <div class="challenge-info">
+                        <span><i class="fas fa-users"></i> 892 متدرب</span>
+                        <span><i class="fas fa-check-circle"></i> 76% حلّوه</span>
+                    </div>
+                    <button class="challenge-btn" onclick="startChallenge('xss')">
+                        <i class="fas fa-play"></i> ابدأ التحدي
+                    </button>
+                </div>
+                <div class="challenge-card hard">
+                    <div class="challenge-badge hard-badge">
+                        <i class="fas fa-skull"></i> صعب
+                    </div>
+                    <h3>تحدي RCE</h3>
+                    <p>حقق تنفيذ أوامر عن بُعد على الخادم</p>
+                    <div class="challenge-info">
+                        <span><i class="fas fa-users"></i> 423 متدرب</span>
+                        <span><i class="fas fa-check-circle"></i> 45% حلّوه</span>
+                    </div>
+                    <button class="challenge-btn" onclick="startChallenge('rce')">
+                        <i class="fas fa-play"></i> ابدأ التحدي
+                    </button>
+                </div>
+                <div class="challenge-card expert">
+                    <div class="challenge-badge expert-badge">
+                        <i class="fas fa-crown"></i> خبير
+                    </div>
+                    <h3>تحدي المختبر الكامل</h3>
+                    <p>اختبر جميع مهاراتك في مختبر متكامل</p>
+                    <div class="challenge-info">
+                        <span><i class="fas fa-users"></i> 187 متدرب</span>
+                        <span><i class="fas fa-check-circle"></i> 12% حلّوه</span>
+                    </div>
+                    <button class="challenge-btn" onclick="startChallenge('expert')">
+                        <i class="fas fa-play"></i> ابدأ التحدي
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المشاكل الشائعة -->
+    <section id="problems" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">المشاكل الشائعة وحلولها</h2>
+                <p class="section-subtitle">أشهر 10 أدوات أمنية ومشاكلها الشائعة مع الحلول</p>
+            </div>
+            <div class="problems-grid">
+                <!-- مشكلة nMap -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-search"></i> nMap - مشكلة عدم اكتشاف المضيفين</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>nMap لا يكتشف المضيفين في الشبكة المحلية</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>تأكد من الاتصال بالشبكة: <code>ping 8.8.8.8</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>استخدم الأمر: <code>nmap -sn 192.168.1.0/24</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>للمسح السريع: <code>nmap -T4 -F target.com</code></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشكلة Wireshark -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-eye"></i> Wireshark - مشكلة عدم التقاط الحزم</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>Wireshark لا يلتقط حزم الشبكة</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>تشغيل Wireshark كمدير: <code>sudo wireshark</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>اختيار الواجهة الصحيحة</p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>استخدام فلاتر: <code>http</code> أو <code>tcp.port == 80</code></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشكلة Metasploit -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-bomb"></i> Metasploit - مشكلة قاعدة البيانات</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>Metasploit لا يتصل بقاعدة البيانات</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>بدء خدمة PostgreSQL: <code>sudo systemctl start postgresql</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>تهيئة قاعدة البيانات: <code>msfdb init</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>التحقق من الاتصال: <code>db_status</code></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشكلة Burp Suite -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-spider"></i> Burp Suite - مشكلة الـ Proxy</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>Burp Suite لا يعترض الطلبات</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>تعيين Proxy في المتصفح: 127.0.0.1:8080</p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>تحميل شهادة Burp</p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>تفعيل Intercept في Proxy tab</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشكلة John the Ripper -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-key"></i> John the Ripper - مشكلة البطء</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>John the Ripper يعمل ببطء شديد</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>استخدام قاموس صغير: <code>--wordlist=rockyou.txt</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>تحديد عدد الخيوط: <code>--fork=4</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>استخدام GPU: <code>john --format=raw-md5 --wordlist=dict.txt hash.txt</code></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشكلة Aircrack-ng -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-wifi"></i> Aircrack-ng - مشكلة الوضع المراقب</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>لا يمكن تفعيل وضع المراقب</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>إيقاف NetworkManager: <code>sudo systemctl stop NetworkManager</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>تفعيل الوضع المراقب: <code>sudo airmon-ng start wlan0</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>التحقق: <code>iwconfig</code></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشكلة OWASP ZAP -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-shield-virus"></i> OWASP ZAP - مشكلة المسح</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>ZAP لا يجد الثغرات</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>تحديث قواعد المسح</p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>استخدام Spider قبل Active Scan</p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>تفعيل جميع سياسات المسح</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشكلة SQLMap -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-database"></i> SQLMap - مشكلة الاتصال</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>SQLMap لا يتصل بالهدف</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>استخدام User-Agent: <code>--user-agent="Mozilla/5.0"</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>إضافة تأخير: <code>--delay=2</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>استخدام Proxy: <code>--proxy=http://127.0.0.1:8080</code></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشكلة Hydra -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-bolt"></i> Hydra - مشكلة البطء</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>Hydra يعمل ببطء</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>زيادة عدد الخيوط: <code>-t 64</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>تقليل التأخير: <code>-w 1</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>استخدام قاموس صغير</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- مشكلة Nikto -->
+                <div class="problem-card">
+                    <div class="problem-header">
+                        <h3><i class="fas fa-search-plus"></i> Nikto - مشكلة SSL</h3>
+                    </div>
+                    <div class="problem-content">
+                        <div class="problem-description">
+                            <h4>المشكلة:</h4>
+                            <p>Nikto لا يتعامل مع SSL</p>
+                        </div>
+                        <div class="problem-solution">
+                            <h4>الحل:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <span class="step-number">1</span>
+                                    <p>استخدام SSL: <code>-ssl</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">2</span>
+                                    <p>تجاهل الشهادة: <code>-nossl</code></p>
+                                </div>
+                                <div class="step">
+                                    <span class="step-number">3</span>
+                                    <p>تحديد المنفذ: <code>-p 443</code></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التيرمنال العملي -->
+    <section id="terminal" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">التيرمنال العملي</h2>
+                <p class="section-subtitle">جرب أوامر Kali Linux مباشرة في المتصفح</p>
+            </div>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <div class="terminal-title">Kali Linux Terminal</div>
+                </div>
+                <div class="terminal-body">
+                    <div class="terminal-output" id="terminalOutput">
+                        <div class="terminal-line">
+                            <span class="prompt">root@kali:~#</span>
+                            <span class="command">welcome to CyberSec Academy Terminal</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="prompt">root@kali:~#</span>
+                            <span class="command">type 'help' for available commands</span>
+                        </div>
+                    </div>
+                    <div class="terminal-input-line">
+                        <span class="prompt">root@kali:~#</span>
+                        <input type="text" id="terminalInput" class="terminal-input" placeholder="Enter command..." autocomplete="off">
+                    </div>
+                </div>
+            </div>
+            <div class="terminal-commands">
+                <h3>الأوامر المتاحة:</h3>
+                <div class="commands-grid">
+                    <button class="cmd-btn" onclick="executeCommand('nmap --help')">nmap --help</button>
+                    <button class="cmd-btn" onclick="executeCommand('whoami')">whoami</button>
+                    <button class="cmd-btn" onclick="executeCommand('pwd')">pwd</button>
+                    <button class="cmd-btn" onclick="executeCommand('ls -la')">ls -la</button>
+                    <button class="cmd-btn" onclick="executeCommand('ifconfig')">ifconfig</button>
+                    <button class="cmd-btn" onclick="executeCommand('netstat -tuln')">netstat -tuln</button>
+                    <button class="cmd-btn" onclick="executeCommand('ps aux')">ps aux</button>
+                    <button class="cmd-btn" onclick="executeCommand('uname -a')">uname -a</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الدورات المدفوعة -->
+    <section id="courses" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">الدورات المدفوعة</h2>
+                <p class="section-subtitle">دورات احترافية متقدمة في الأمن السيبراني</p>
+            </div>
+
+            <!-- الفيديوهات المجانية -->
+            <div class="free-videos">
+                <h3>فيديوهات مجانية</h3>
+                <div class="videos-grid">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=225&fit=crop" alt="nMap Tutorial">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-duration-badge">40:00</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>تعلم nMap من الصفر</h4>
+                            <p>دورة شاملة لتعلم استخدام nMap</p>
+                            <div class="video-stats">
+                                <span><i class="fas fa-eye"></i> 15.2K</span>
+                                <span><i class="fas fa-thumbs-up"></i> 1.2K</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=225&fit=crop" alt="Wireshark Tutorial">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-duration-badge">40:00</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>تحليل الشبكة بـ Wireshark</h4>
+                            <p>تعلم تحليل حركة الشبكة واكتشاف التهديدات</p>
+                            <div class="video-stats">
+                                <span><i class="fas fa-eye"></i> 12.8K</span>
+                                <span><i class="fas fa-thumbs-up"></i> 980</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=225&fit=crop" alt="Metasploit Tutorial">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-duration-badge">40:00</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>اختبار الاختراق بـ Metasploit</h4>
+                            <p>دورة متقدمة في استخدام Metasploit</p>
+                            <div class="video-stats">
+                                <span><i class="fas fa-eye"></i> 18.5K</span>
+                                <span><i class="fas fa-thumbs-up"></i> 1.5K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- فيديوهات الدورات المدفوعة -->
+            <div class="paid-course-videos">
+                <h3>فيديوهات الدورات المدفوعة</h3>
+                <div class="videos-grid">
+                    <div class="video-card premium-video">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=225&fit=crop" alt="nMap Advanced">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-duration-badge">40:00</div>
+                            <div class="premium-badge">مدفوع</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>nMap المتقدم - دورة احترافية</h4>
+                            <p>تقنيات متقدمة في مسح الشبكات واكتشاف الثغرات</p>
+                            <div class="video-stats">
+                                <span><i class="fas fa-eye"></i> 8.5K</span>
+                                <span><i class="fas fa-thumbs-up"></i> 750</span>
+                            </div>
+                            <div class="video-price">$5</div>
+                        </div>
+                    </div>
+
+                    <div class="video-card premium-video">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=225&fit=crop" alt="Wireshark Advanced">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-duration-badge">40:00</div>
+                            <div class="premium-badge">مدفوع</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Wireshark المتقدم - تحليل عميق</h4>
+                            <p>تقنيات متقدمة في تحليل حركة الشبكة واكتشاف التهديدات</p>
+                            <div class="video-stats">
+                                <span><i class="fas fa-eye"></i> 6.2K</span>
+                                <span><i class="fas fa-thumbs-up"></i> 520</span>
+                            </div>
+                            <div class="video-price">$5</div>
+                        </div>
+                    </div>
+
+                    <div class="video-card premium-video">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=225&fit=crop" alt="Metasploit Advanced">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-duration-badge">40:00</div>
+                            <div class="premium-badge">مدفوع</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Metasploit المتقدم - اختبار اختراق</h4>
+                            <p>تقنيات متقدمة في اختبار الاختراق واستغلال الثغرات</p>
+                            <div class="video-stats">
+                                <span><i class="fas fa-eye"></i> 9.8K</span>
+                                <span><i class="fas fa-thumbs-up"></i> 890</span>
+                            </div>
+                            <div class="video-price">$5</div>
+                        </div>
+                    </div>
+
+                    <div class="video-card premium-video">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=225&fit=crop" alt="Burp Suite Advanced">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-duration-badge">40:00</div>
+                            <div class="premium-badge">مدفوع</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Burp Suite المتقدم - أمان الويب</h4>
+                            <p>تقنيات متقدمة في اختبار أمان تطبيقات الويب</p>
+                            <div class="video-stats">
+                                <span><i class="fas fa-eye"></i> 7.3K</span>
+                                <span><i class="fas fa-thumbs-up"></i> 650</span>
+                            </div>
+                            <div class="video-price">$5</div>
+                        </div>
+                    </div>
+
+                    <div class="video-card premium-video">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=225&fit=crop" alt="John the Ripper Advanced">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-duration-badge">40:00</div>
+                            <div class="premium-badge">مدفوع</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>John the Ripper المتقدم - كسر كلمات المرور</h4>
+                            <p>تقنيات متقدمة في كسر كلمات المرور والهاش</p>
+                            <div class="video-stats">
+                                <span><i class="fas fa-eye"></i> 5.9K</span>
+                                <span><i class="fas fa-thumbs-up"></i> 480</span>
+                            </div>
+                            <div class="video-price">$5</div>
+                        </div>
+                    </div>
+
+                    <div class="video-card premium-video">
+                        <div class="video-thumbnail">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=400&h=225&fit=crop" alt="Aircrack-ng Advanced">
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                            <div class="video-duration-badge">40:00</div>
+                            <div class="premium-badge">مدفوع</div>
+                        </div>
+                        <div class="video-info">
+                            <h4>Aircrack-ng المتقدم - أمان الشبكات اللاسلكية</h4>
+                            <p>تقنيات متقدمة في اختبار أمان الشبكات اللاسلكية</p>
+                            <div class="video-stats">
+                                <span><i class="fas fa-eye"></i> 4.7K</span>
+                                <span><i class="fas fa-thumbs-up"></i> 390</span>
+                            </div>
+                            <div class="video-price">$5</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- الدورات المدفوعة -->
+            <div class="paid-courses">
+                <h3>الدورات المدفوعة</h3>
+                <div class="courses-grid">
+                    <!-- دورة اختبار الاختراق الكاملة -->
+                    <div class="course-card premium">
+                        <div class="course-badge">الأكثر شعبية</div>
+                        <div class="course-header">
+                            <h4>دورة اختبار الاختراق الكاملة</h4>
+                            <div class="course-price">مجاني</div>
+                        </div>
+                        <div class="course-content">
+                            <p>دورة شاملة من الصفر إلى الاحتراف في اختبار الاختراق</p>
+                            <ul class="course-features">
+                                <li><i class="fas fa-check"></i> 50+ فيديو تعليمي</li>
+                                <li><i class="fas fa-check"></i> 30+ ساعة تدريب</li>
+                                <li><i class="fas fa-check"></i> معامل افتراضية حقيقية</li>
+                                <li><i class="fas fa-check"></i> شهادة إتمام</li>
+                                <li><i class="fas fa-check"></i> دعم فني مستمر</li>
+                            </ul>
+                        </div>
+                        <button class="course-btn" onclick="openCourseDetails('penetration-testing')">
+                            <i class="fas fa-play"></i>
+                            ابدأ الدورة
+                        </button>
+                    </div>
+                    
+                    <!-- دورة أمان تطبيقات الويب -->
+                    <div class="course-card premium">
+                        <div class="course-badge">جديد</div>
+                        <div class="course-header">
+                            <h4>أمان تطبيقات الويب المتقدم</h4>
+                            <div class="course-price">مجاني</div>
+                        </div>
+                        <div class="course-content">
+                            <p>تعلم اكتشاف واستغلال ثغرات OWASP Top 10</p>
+                            <ul class="course-features">
+                                <li><i class="fas fa-check"></i> SQL Injection</li>
+                                <li><i class="fas fa-check"></i> XSS و CSRF</li>
+                                <li><i class="fas fa-check"></i> SSRF و XXE</li>
+                                <li><i class="fas fa-check"></i> 40+ فيديو</li>
+                                <li><i class="fas fa-check"></i> تمارين عملية</li>
+                            </ul>
+                        </div>
+                        <button class="course-btn" onclick="openCourseDetails('web-security')">
+                            <i class="fas fa-play"></i>
+                            ابدأ الدورة
+                        </button>
+                    </div>
+                    
+                    <!-- دورة Kali Linux المتقدمة -->
+                    <div class="course-card premium">
+                        <div class="course-badge">مميز</div>
+                        <div class="course-header">
+                            <h4>Kali Linux - من المبتدئ إلى الخبير</h4>
+                            <div class="course-price">مجاني</div>
+                        </div>
+                        <div class="course-content">
+                            <p>إتقان Kali Linux والأدوات المدمجة</p>
+                            <ul class="course-features">
+                                <li><i class="fas fa-check"></i> تثبيت وإعداد Kali</li>
+                                <li><i class="fas fa-check"></i> 50+ أداة عملية</li>
+                                <li><i class="fas fa-check"></i> سيناريوهات حقيقية</li>
+                                <li><i class="fas fa-check"></i> 60+ فيديو</li>
+                                <li><i class="fas fa-check"></i> مشاريع عملية</li>
+                            </ul>
+                        </div>
+                        <button class="course-btn" onclick="openCourseDetails('kali-advanced')">
+                            <i class="fas fa-play"></i>
+                            ابدأ الدورة
+                        </button>
+                    </div>
+                    
+                    <!-- أقوى 10 أدوات - $5 -->
+                    <div class="course-card premium">
+                        <div class="course-badge">الأقوى</div>
+                        <div class="course-header">
+                            <h4>أقوى 10 أدوات أمنية</h4>
+                            <div class="course-price">مجاني</div>
+                        </div>
+                        <div class="course-content">
+                            <p>دورة شاملة تغطي أقوى 10 أدوات في الأمن السيبراني</p>
+                            <ul class="course-features">
+                                <li><i class="fas fa-check"></i> nMap متقدم</li>
+                                <li><i class="fas fa-check"></i> Metasploit Framework</li>
+                                <li><i class="fas fa-check"></i> Burp Suite Professional</li>
+                                <li><i class="fas fa-check"></i> Wireshark متقدم</li>
+                                <li><i class="fas fa-check"></i> + 6 أدوات أخرى</li>
+                            </ul>
+                        </div>
+                        <button class="course-btn" onclick="openCourseDetails('top-tools')">
+                            <i class="fas fa-play"></i>
+                            ابدأ الدورة
+                        </button>
+                    </div>
+
+                    <!-- 20 أداة إضافية - $1 لكل أداة -->
+                    <div class="course-card standard">
+                        <div class="course-header">
+                            <h4>20 أداة إضافية</h4>
+                            <div class="course-price">$1 لكل أداة</div>
+                        </div>
+                        <div class="course-content">
+                            <p>اختر الأدوات التي تريد تعلمها</p>
+                            <div class="tools-selection">
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool1" value="1">
+                                    <label for="tool1">John the Ripper</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool2" value="1">
+                                    <label for="tool2">Aircrack-ng</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool3" value="1">
+                                    <label for="tool3">OWASP ZAP</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool4" value="1">
+                                    <label for="tool4">SQLMap</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool5" value="1">
+                                    <label for="tool5">Hydra</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool6" value="1">
+                                    <label for="tool6">Nikto</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool7" value="1">
+                                    <label for="tool7">Nessus</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool8" value="1">
+                                    <label for="tool8">Maltego</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool9" value="1">
+                                    <label for="tool9">Cobalt Strike</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool10" value="1">
+                                    <label for="tool10">Ghidra</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool11" value="1">
+                                    <label for="tool11">Volatility</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool12" value="1">
+                                    <label for="tool12">Snort</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool13" value="1">
+                                    <label for="tool13">OpenVAS</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool14" value="1">
+                                    <label for="tool14">Aircrack-ng</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool15" value="1">
+                                    <label for="tool15">Hashcat</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool16" value="1">
+                                    <label for="tool16">Medusa</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool17" value="1">
+                                    <label for="tool17">Dirb</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool18" value="1">
+                                    <label for="tool18">Gobuster</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool19" value="1">
+                                    <label for="tool19">Sublist3r</label>
+                                </div>
+                                <div class="tool-option">
+                                    <input type="checkbox" id="tool20" value="1">
+                                    <label for="tool20">Recon-ng</label>
+                                </div>
+                            </div>
+                            <div class="total-price">
+                                <span>المجموع: $<span id="totalPrice">0</span></span>
+                            </div>
+                        </div>
+                        <button class="course-btn" onclick="purchaseSelectedTools()">
+                            <i class="fas fa-shopping-cart"></i>
+                            اشتر المحدد
+                        </button>
+                    </div>
+                </div>
+
+                <!-- طلب دورة مخصصة -->
+                <div class="custom-course">
+                    <h3>طلب دورة مخصصة</h3>
+                    <div class="custom-course-form">
+                        <div class="form-group">
+                            <label for="courseTopic">موضوع الدورة:</label>
+                            <input type="text" id="courseTopic" placeholder="مثال: أمان تطبيقات الويب">
+                        </div>
+                        <div class="form-group">
+                            <label for="courseDuration">مدة الدورة:</label>
+                            <select id="courseDuration">
+                                <option value="1">ساعة واحدة</option>
+                                <option value="2">ساعتان</option>
+                                <option value="4">4 ساعات</option>
+                                <option value="8">8 ساعات</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="courseLevel">المستوى:</label>
+                            <select id="courseLevel">
+                                <option value="beginner">مبتدئ</option>
+                                <option value="intermediate">متوسط</option>
+                                <option value="advanced">متقدم</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="courseDescription">وصف الدورة:</label>
+                            <textarea id="courseDescription" placeholder="اشرح ما تريد تعلمه بالتفصيل"></textarea>
+                        </div>
+                        <button class="course-btn" onclick="requestCustomCourse()">
+                            <i class="fas fa-paper-plane"></i>
+                            أرسل الطلب
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التطويرات -->
+    <section id="development" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">التطويرات</h2>
+                <p class="section-subtitle">شارك في تطوير الموقع واقترح ميزات جديدة</p>
+            </div>
+
+            <div class="development-content">
+                <div class="development-card">
+                    <div class="card-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>التواصل مع المطور</h3>
+                    <p>تواصل معي مباشرة لطرح الأسئلة أو طلب المساعدة</p>
+                    <div class="contact-methods">
+                        <a href="https://www.instagram.com/1_.1.1_.1?igsh=N2tpMmJuMWNrOWJ5" target="_blank" class="contact-method">
+                            <i class="fab fa-instagram"></i>
+                            <span>إنستجرام</span>
+                        </a>
+                        <a href="mailto:developer@cybersec-academy.com" class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>البريد الإلكتروني</span>
+                        </a>
+                        <a href="https://wa.me/1234567890" class="contact-method">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>واتساب</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="development-card">
+                    <div class="card-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>اقتراحات التطوير</h3>
+                    <p>اقترح ميزات جديدة أو تحسينات للموقع</p>
+                    <div class="suggestion-form">
+                        <div class="form-group">
+                            <label for="suggestionTitle">عنوان الاقتراح:</label>
+                            <input type="text" id="suggestionTitle" placeholder="مثال: إضافة قسم جديد للأدوات">
+                        </div>
+                        <div class="form-group">
+                            <label for="suggestionCategory">الفئة:</label>
+                            <select id="suggestionCategory">
+                                <option value="feature">ميزة جديدة</option>
+                                <option value="improvement">تحسين</option>
+                                <option value="bug">إصلاح خطأ</option>
+                                <option value="design">التصميم</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="suggestionDescription">وصف الاقتراح:</label>
+                            <textarea id="suggestionDescription" placeholder="اشرح اقتراحك بالتفصيل"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="suggestionPriority">الأولوية:</label>
+                            <select id="suggestionPriority">
+                                <option value="low">منخفضة</option>
+                                <option value="medium">متوسطة</option>
+                                <option value="high">عالية</option>
+                                <option value="urgent">عاجلة</option>
+                            </select>
+                        </div>
+                        <button class="suggestion-btn" onclick="submitSuggestion()">
+                            <i class="fas fa-paper-plane"></i>
+                            أرسل الاقتراح
+                        </button>
+                    </div>
+                </div>
+
+                <div class="development-card">
+                    <div class="card-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3>خطة التطوير</h3>
+                    <p>الميزات القادمة في التحديثات المستقبلية</p>
+                    <div class="roadmap">
+                        <div class="roadmap-item completed">
+                            <div class="roadmap-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="roadmap-content">
+                                <h4>التيرمنال العملي</h4>
+                                <p>تم إضافة تيرمنال محاكي Kali Linux</p>
+                            </div>
+                        </div>
+                        <div class="roadmap-item in-progress">
+                            <div class="roadmap-icon">
+                                <i class="fas fa-spinner"></i>
+                            </div>
+                            <div class="roadmap-content">
+                                <h4>بوت خدمة العملاء</h4>
+                                <p>قيد التطوير - بوت ذكاء اصطناعي</p>
+                            </div>
+                        </div>
+                        <div class="roadmap-item planned">
+                            <div class="roadmap-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="roadmap-content">
+                                <h4>نظام الشهادات</h4>
+                                <p>شهادات إلكترونية بعد إكمال الدورات</p>
+                            </div>
+                        </div>
+                        <div class="roadmap-item planned">
+                            <div class="roadmap-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="roadmap-content">
+                                <h4>منتدى النقاش</h4>
+                                <p>منتدى للمناقشة وتبادل الخبرات</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم خدمة العملاء -->
+    <section id="customer-service" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">خدمة العملاء</h2>
+                <p class="section-subtitle">بوت ذكاء اصطناعي متقدم لمساعدتك</p>
+            </div>
+
+            <div class="customer-service-content">
+                <div class="chat-container">
+                    <div class="chat-header">
+                        <div class="bot-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="bot-info">
+                            <h4>مساعد الأمن السيبراني</h4>
+                            <span class="status">متصل الآن</span>
+                        </div>
+                        <div class="chat-controls">
+                            <button class="control-btn" onclick="clearChat()">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                            <button class="control-btn" onclick="toggleChat()">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message bot-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <p>مرحباً! أنا مساعدك في الأمن السيبراني. كيف يمكنني مساعدتك اليوم؟</p>
+                                <div class="message-time">الآن</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chat-input-container">
+                        <div class="quick-questions">
+                            <button class="quick-btn" onclick="askQuestion('كيف أستخدم nMap؟')">كيف أستخدم nMap؟</button>
+                            <button class="quick-btn" onclick="askQuestion('ما هي أفضل أدوات الأمن السيبراني؟')">أفضل أدوات الأمن</button>
+                            <button class="quick-btn" onclick="askQuestion('كيف أبدأ في الأمن السيبراني؟')">كيف أبدأ؟</button>
+                        </div>
+                        <div class="chat-input">
+                            <input type="text" id="chatInput" placeholder="اكتب سؤالك هنا..." onkeypress="handleChatInput(event)">
+                            <button class="send-btn" onclick="sendMessage()">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>متاح 24/7</h4>
+                        <p>البوت متاح على مدار الساعة لمساعدتك</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h4>ذكاء اصطناعي متقدم</h4>
+                        <p>مدعوم بـ ChatGPT لأفضل الإجابات</p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>أمان المعلومات</h4>
+                        <p>جميع المحادثات محمية ومشفرة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الإعدادات -->
+    <section id="settings" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">الإعدادات</h2>
+                <p class="section-subtitle">خصص تجربتك في الموقع</p>
+            </div>
+
+            <div class="settings-content">
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <i class="fas fa-sun"></i>
+                        <h3>التحكم في الإضاءة</h3>
+                    </div>
+                    <div class="settings-body">
+                        <div class="setting-item">
+                            <label for="brightness">سطوع الموقع</label>
+                            <input type="range" id="brightness" min="0" max="100" value="100" onchange="adjustBrightness(this.value)">
+                            <span class="value-display">100%</span>
+                        </div>
+                        <div class="setting-item">
+                            <label for="contrast">التباين</label>
+                            <input type="range" id="contrast" min="0" max="200" value="100" onchange="adjustContrast(this.value)">
+                            <span class="value-display">100%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <i class="fas fa-moon"></i>
+                        <h3>وضع الموقع</h3>
+                    </div>
+                    <div class="settings-body">
+                        <div class="theme-options">
+                            <div class="theme-option" onclick="setTheme('light')">
+                                <div class="theme-preview light-theme"></div>
+                                <span>النهاري</span>
+                            </div>
+                            <div class="theme-option" onclick="setTheme('dark')">
+                                <div class="theme-preview dark-theme"></div>
+                                <span>الليلي</span>
+                            </div>
+                            <div class="theme-option" onclick="setTheme('auto')">
+                                <div class="theme-preview auto-theme"></div>
+                                <span>تلقائي</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <i class="fas fa-font"></i>
+                        <h3>تخصيص الخط</h3>
+                    </div>
+                    <div class="settings-body">
+                        <div class="setting-item">
+                            <label for="fontSize">حجم الخط</label>
+                            <input type="range" id="fontSize" min="12" max="24" value="16" onchange="adjustFontSize(this.value)">
+                            <span class="value-display">16px</span>
+                        </div>
+                        <div class="setting-item">
+                            <label for="fontFamily">نوع الخط</label>
+                            <select id="fontFamily" onchange="changeFontFamily(this.value)">
+                                <option value="Cairo">Cairo</option>
+                                <option value="Arial">Arial</option>
+                                <option value="Tahoma">Tahoma</option>
+                                <option value="Times New Roman">Times New Roman</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <label for="lineHeight">ارتفاع السطر</label>
+                            <input type="range" id="lineHeight" min="1" max="3" step="0.1" value="1.6" onchange="adjustLineHeight(this.value)">
+                            <span class="value-display">1.6</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <i class="fas fa-palette"></i>
+                        <h3>الألوان</h3>
+                    </div>
+                    <div class="settings-body">
+                        <div class="color-options">
+                            <div class="color-option" onclick="setColorScheme('blue')">
+                                <div class="color-preview blue-scheme"></div>
+                                <span>أزرق</span>
+                            </div>
+                            <div class="color-option" onclick="setColorScheme('green')">
+                                <div class="color-preview green-scheme"></div>
+                                <span>أخضر</span>
+                            </div>
+                            <div class="color-option" onclick="setColorScheme('purple')">
+                                <div class="color-preview purple-scheme"></div>
+                                <span>بنفسجي</span>
+                            </div>
+                            <div class="color-option" onclick="setColorScheme('red')">
+                                <div class="color-preview red-scheme"></div>
+                                <span>أحمر</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="settings-card">
+                    <div class="settings-header">
+                        <i class="fas fa-cog"></i>
+                        <h3>إعدادات عامة</h3>
+                    </div>
+                    <div class="settings-body">
+                        <div class="setting-item">
+                            <label class="switch">
+                                <input type="checkbox" id="animations" checked onchange="toggleAnimations(this.checked)">
+                                <span class="slider"></span>
+                            </label>
+                            <span>تفعيل الحركات</span>
+                        </div>
+                        <div class="setting-item">
+                            <label class="switch">
+                                <input type="checkbox" id="sounds" onchange="toggleSounds(this.checked)">
+                                <span class="slider"></span>
+                            </label>
+                            <span>الأصوات</span>
+                        </div>
+                        <div class="setting-item">
+                            <label class="switch">
+                                <input type="checkbox" id="notifications" checked onchange="toggleNotifications(this.checked)">
+                                <span class="slider"></span>
+                            </label>
+                            <span>الإشعارات</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="settings-actions">
+                <button class="reset-btn" onclick="resetSettings()">
+                    <i class="fas fa-undo"></i>
+                    إعادة تعيين
+                </button>
+                <button class="save-btn" onclick="saveSettings()">
+                    <i class="fas fa-save"></i>
+                    حفظ الإعدادات
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المطور -->
+    <section id="developer" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">المطور</h2>
+                <p class="section-subtitle">تعرف على مطور هذا الموقع</p>
+            </div>
+            <div class="developer-content">
+                <div class="developer-card">
+                    <div class="developer-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="developer-name">محمد المساعيد</h3>
+                    <p class="developer-title">مطور مواقع وتطبيقات</p>
+                    <p class="developer-description">
+                        مطور متخصص في إنشاء المواقع التفاعلية وتطبيقات الويب. لدي خبرة واسعة في تقنيات الويب الحديثة والأمن السيبراني.
+                    </p>
+                    <div class="developer-skills">
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Cybersecurity</span>
+                        <span class="skill-tag">Web Development</span>
+                    </div>
+                    <div class="developer-contact">
+                        <a href="https://www.instagram.com/1_.1.1_.1?igsh=N2tpMmJuMWNrOWJ5" target="_blank" class="contact-btn instagram">
+                            <i class="fab fa-instagram"></i> تابعني على الإنستجرام
+                        </a>
+                        <a href="mailto:developer@cybersec-academy.com" class="contact-btn email">
+                            <i class="fas fa-envelope"></i> تواصل معي
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal للأدوات -->
+    <div id="toolModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">اسم الأداة</h3>
+                <span class="close" onclick="closeToolModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="modalContent">
+                    <!-- محتوى الأداة -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal لفيديو Kali -->
+    <div id="kaliModal" class="modal">
+        <div class="modal-content video-modal">
+            <div class="modal-header">
+                <h3>تثبيت Kali Linux</h3>
+                <span class="close" onclick="closeKaliModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="video-container">
+                    <iframe id="kaliVideo" src="" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CyberSec Academy</h4>
+                    <p>أكاديمية الأمن السيبراني التفاعلية</p>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#tools">الأدوات</a></li>
+                        <li><a href="#practical">التجارب العملية</a></li>
+                        <li><a href="#kali">Kali Linux</a></li>
+                        <li><a href="#developer">المطور</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/1_.1.1_.1?igsh=N2tpMmJuMWNrOWJ5" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="mailto:developer@cybersec-academy.com">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CyberSec Academy. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="mobile.js"></script>
+    <script src="mobile-menu.js"></script>
+    <button id="backToTop" aria-label="العودة للأعلى" title="العودة للأعلى" style="position:fixed;bottom:24px;left:24px;display:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,0.15);background:rgba(0,0,0,0.5);color:#fff;z-index:2000;backdrop-filter:blur(6px);">▲</button>
+</body>
+
+</html>

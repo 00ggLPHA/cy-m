@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة متجاوبة للهاتف</title>
+    <style>
+        /* إعادة تعيين الهوامش والحشو */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        
+        /* شريط التنقل */
+        .nav-container {
+            background-color: #1a1a1a;
+            padding: 1rem;
+            position: relative;
+        }
+        
+        .logo {
+            color: white;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        
+        /* زر القائمة */
+        .hamburger {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            position: absolute;
+            left: 1rem;
+            top: 1rem;
+        }
+        
+        /* القائمة الجانبية */
+        .nav-menu {
+            position: fixed;
+            top: 0;
+            right: -300px;
+            width: 250px;
+            height: 100vh;
+            background-color: #2c3e50;
+            transition: 0.3s;
+            padding-top: 4rem;
+            z-index: 1000;
+        }
+        
+        .nav-menu.active {
+            right: 0;
+        }
+        
+        .nav-link {
+            display: block;
+            color: white;
+            padding: 1rem;
+            text-decoration: none;
+            border-bottom: 1px solid #34495e;
+            transition: 0.3s;
+        }
+        
+        .nav-link:hover {
+            background-color: #34495e;
+        }
+        
+        /* المحتوى الرئيسي */
+        .content {
+            padding: 2rem;
+        }
+        
+        h1 {
+            margin-bottom: 1.5rem;
+            color: #2c3e50;
+        }
+        
+        p {
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+        
+        /* للشاشات الكبيرة */
+        @media (min-width: 768px) {
+            .hamburger {
+                display: none;
+            }
+            
+            .nav-menu {
+                position: static;
+                width: auto;
+                height: auto;
+                background: none;
+                padding: 0;
+                display: flex;
+            }
+            
+            .nav-link {
+                border: none;
+                padding: 0.5rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="nav-container">
+        <button class="hamburger">☰</button>
+        <div class="logo">CyberSec Academy</div>
+        
+        <div class="nav-menu">
+            <a href="#home" class="nav-link">الرئيسية</a>
+            <a href="#tools" class="nav-link">الأدوات</a>
+            <a href="#tutorials" class="nav-link">الدروس</a>
+            <a href="#about" class="nav-link">من نحن</a>
+            <a href="#contact" class="nav-link">اتصل بنا</a>
+        </div>
+    </nav>
+    
+    <!-- المحتوى الرئيسي -->
+    <div class="content">
+        <h1>مرحباً بكم في أكاديمية الأمن السيبراني</h1>
+        <p>هذا مثال على قائمة متجاوبة تعمل على جميع أحجام الشاشات. جرب تصغير نافذة المتصفح لترى كيف تتحول القائمة إلى قائمة منسدلة على الشاشات الصغيرة.</p>
+    </div>
+    
+    <script>
+        // تفعيل زر القائمة
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // إغلاق القائمة عند النقر على رابط
+        const navLinks = document.querySelectorAll('.nav-link');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
